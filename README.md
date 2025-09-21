@@ -2,7 +2,14 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+
+## Clone from git
+git clone https://github.com/Asad2730/smart_task_manager_frontend.git 
+
 First, run the development server:
+
+## intall using bun or any package manger  
+ bun i 
 
 ```bash
 npm run dev
